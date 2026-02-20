@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+yt-dlp
+python-dotenv
+Flask==2.3.3
+gunicorn==21.2.0
